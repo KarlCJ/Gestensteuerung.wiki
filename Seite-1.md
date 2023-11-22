@@ -2,7 +2,7 @@
 
 Unser Ziel ist es, die Interaktion in Videocalls durch intuitive und innovative Technologien zu revolutionisieren. Wir integrieren fortschrittliche Gestensteuerung, um eine nahtlosere und interaktivere Benutzererfahrung zu ermöglichen. Unsere Motivationen umfassen:  
 
-### Einbindung von OpenCV: Durch die Verwendung von OpenCV binden wir die Kamera in die Software ein und ermöglichen eine effektive Gestensteuerung. Dies erlaubt uns, sowohl Bildverarbeitung als auch Erkennung von Handgesten präzise zu implementieren.  
+### Einbindung von OpenCV:### Durch die Verwendung von OpenCV binden wir die Kamera in die Software ein und ermöglichen eine effektive Gestensteuerung. Dies erlaubt uns, sowohl Bildverarbeitung als auch Erkennung von Handgesten präzise zu implementieren.  
 
 ### Verwendung von Kotlin: Wir nutzen Kotlin aufgrund seiner Effizienz und Interoperabilität mit Java. Dies ermöglicht eine robuste Entwicklungsumgebung für unsere Anwendung.  
 
