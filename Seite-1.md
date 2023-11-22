@@ -20,5 +20,6 @@ Für eine ansprechende und benutzerfreundliche Oberfläche setzen wir auf JavaFX
 ### Erweiterung der Gestensteuerung:   
 Wir planen, zusätzliche Gesten für weitere Funktionen wie Lauter/Leiser-Regelung zu integrieren, um die Benutzerinteraktion weiter zu verbessern.
 
+### Motivation:  
 Unser Hauptziel ist es, die Art und Weise, wie Menschen in Videocalls interagieren, zu modernisieren und zu vereinfachen. Durch die Kombination dieser Technologien schaffen wir eine zukunftsweisende Plattform, die Komfort und Effizienz in der digitalen Kommunikation steigert.
 
