@@ -4,7 +4,7 @@ Externer Python Prozess ✔
 Hände Erkennen ✔  
 Koordinaten von Zeigefinger Spitze an Kotlin übermitteln ✔  
 Handgesten erkennen  
-GUI Erstellen  ✔
+GUI Erstellen  ✔  
 GUI Bedienung mit Zeigefinger  ✔
 Funktionen vom GUI  
 (Emojis mit Gesten)  
