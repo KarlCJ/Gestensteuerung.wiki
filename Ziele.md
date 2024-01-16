@@ -1,4 +1,3 @@
-### Sprint 1:
 Kamera erfassen ✔  
 Externer Python Prozess ✔  
 Hände Erkennen ✔  
