@@ -11,6 +11,6 @@
 
 ## Systemarchitektur
 
-- **Modularer Aufbau**: Das Projekt ist modular aufgebaut, was eine klare Trennung der verschiedenen Komponenten wie Gestenerkennung, UI-Interaktion und Verarbeitungslogik ermöglicht.
-- **Echtzeitverarbeitung**: Ein besonderer Fokus liegt auf der Echtzeitverarbeitung von Gesten, um eine flüssige und intuitive Benutzererfahrung zu bieten.
+- **Strukturierte Gliederung**: Das Projekt ist in klar definierte Teile gegliedert, wie zum Beispiel die Gestenerkennung und die Benutzeroberfläche. Diese Strukturierung macht es einfacher, Änderungen vorzunehmen und das System zu erweitern.
+- **Echtzeitverarbeitung**: Es ist uns wichtig, dass die Gesten der Benutzer schnell erkannt und verarbeitet werden, um eine flüssige und intuitive Nutzung zu ermöglichen.
 
