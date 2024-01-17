@@ -17,8 +17,4 @@ Das Gestensteuerungsprojekt ist eine Anwendung, die es Benutzern ermöglicht, UI
 
 ## Zielsetzung
 
-Unser Ziel ist es, eine benutzerfreundliche und effiziente Lösung für die Interaktion in digitalen Umgebungen zu schaffen und die Kommunikation in Videochats durch Gestensteuerung zu verbessern.
-
-## Weiterführende Informationen
-
-Für detailliertere Informationen über Installation, Nutzung und Beitrag zum Projekt, besuchen Sie bitte die entsprechenden Seiten dieses Wikis.
+Unser Ziel ist es, eine benutzerfreundliche Software für die Interaktion in digitalen Umgebungen zu schaffen und die Kommunikation in Videochats durch Gestensteuerung zu verbessern.
