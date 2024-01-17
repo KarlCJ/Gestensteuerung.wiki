@@ -8,4 +8,4 @@
 - [Benutzeranleitung](benutzeranleitung)
 - [Entwicklung und Beitrag](entwicklung-und-beitrag)
 - [Ziele](Ziele)
-- [zu lösende Probleme](zu lösende Probleme)
+- [zu lösende Probleme](zu-lösende-Probleme)
