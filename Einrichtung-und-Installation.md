@@ -10,7 +10,7 @@ Schnelle Anleitung zur Einrichtung des Gestensteuerungsprojekts.
 ## Installation
 
 1. **Repository klonen:**
-git clone https://github.com/IhrGitHubBenutzername/Gestensteuerungsprojekt.git
+git clone https://github.com/KarlCJ/Gestensteuerung.git
 
 
 2. **Wechseln Sie in das Projektverzeichnis:**
