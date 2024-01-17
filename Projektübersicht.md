@@ -2,7 +2,7 @@
 
 ## Was ist das Gestensteuerungsprojekt?
 
-Das Gestensteuerungsprojekt ist eine Anwendung, die es Benutzern ermöglicht, UI-Elemente in einem Videochat-Fenster mit Handgesten zu steuern. Dieses Projekt nutzt modernste Technologien in den Bereichen Bildverarbeitung und maschinelles Lernen, um eine intuitive und interaktive Benutzererfahrung zu bieten.
+Das Gestensteuerungsprojekt ist eine Anwendung, die es Benutzern ermöglicht, UI-Elemente in einem Videochat-Fenster mit Handgesten zu steuern. Dieses Projekt nutzt Technologien in den Bereichen Bildverarbeitung und maschinelles Lernen, um eine intuitive und interaktive Benutzererfahrung zu bieten.
 
 ## Hauptmerkmale
 
