@@ -1,4 +1,10 @@
-# Verwendete Technologien
+halterung
+
+## Technischer Überblick
+
+- **Programmiersprache**: Python
+- **Hauptbibliotheken**: PyQt5 für das UI-Design, OpenCV für die Bildverarbeitung und MediaPipe für die Gestenerkennung.
+
 ### Motivationen für das Gestensteuerungsprojekt in Videocalls  
 
 Unser Ziel ist es, die Interaktion in Videocalls durch intuitive und innovative Technologien zu revolutionisieren. Wir integrieren fortschrittliche Gestensteuerung, um eine nahtlosere und interaktivere Benutzererfahrung zu ermöglichen. Unsere Motivationen umfassen:  
