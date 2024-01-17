@@ -5,6 +5,6 @@
 # Inhaltsverzeichnis
 - [Projektübersicht](projektübersicht)
 - [Einrichtung und Installation](einrichtung-und-installation)
-- [Entwicklung und Beitrag](entwicklung-und-beitrag)
+- [Verwendete Technologien](Verwendete-Technologien)
 - [Ziele](Ziele)
 - [Zu lösende Probleme](zu-lösende-Probleme)
