@@ -3,7 +3,7 @@
 
 
 # Inhaltsverzeichnis
-- [Projektübersicht](#projektübersicht)
+- [Projektübersicht](projektübersicht)
 - [Einrichtung und Installation](#einrichtung-und-installation)
 - [Benutzeranleitung](#benutzeranleitung)
 - [Entwicklung und Beitrag](#entwicklung-und-beitrag)
