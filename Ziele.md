@@ -15,7 +15,7 @@ Nutzer, indem es ihnen ermöglicht, ihre Umgebung in Videoanrufen unscharf zu ma
 - ✅ **Game-Menü Erstellung**: Design und Implementierung eines interaktiven Game-Menüs, das es den Benutzern ermöglicht, verschiedene Spiele      auszuwählen und zu starten.
 - ✅ **Anruf Auflegen**: Ein Button der es ermöglicht das Programm zu stoppen und somit, den Anruf beendet.
 
-## Meilenstein 4: Erweiterte Funktionen und Anwendungsentwicklung (Erweiterung)
+### Meilenstein 4: Erweiterte Funktionen und Anwendungsentwicklung (Erweiterung)
 
 - 🔲 **Handgesten erkennen**: Weiterentwicklung der Fähigkeit, spezifische Handgesten präzise zu erkennen und zu interpretieren, um eine natürlichere Interaktion mit der Anwendung zu ermöglichen.
 - 🔲 **Funktionen vom GUI (Emojis mit Gesten)**: Implementierung zusätzlicher GUI-Funktionen, wie das Senden von Emojis durch spezifische Handgesten, um die Kommunikation lebendiger und ausdrucksstärker zu gestalten.
