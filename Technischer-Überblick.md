@@ -1,5 +1,5 @@
 # Technischer Überblick
-## Programmiersprachee
+## Programmiersprache
 
 - **Python**: Wir haben uns für Python entschieden, da es eine der führenden Programmiersprachen für maschinelles Lernen und Deep Learning ist. Diese Eigenschaften machen es ideal für die Entwicklung von KI-basierten Anwendungen wie unserem Gestensteuerungsprojekt.
 
