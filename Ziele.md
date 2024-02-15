@@ -21,4 +21,6 @@ Nutzer, indem es ihnen ermöglicht, ihre Umgebung in Videoanrufen unscharf zu ma
 - 🔲 **Funktionen vom GUI (Emojis mit Gesten)**: Implementierung zusätzlicher GUI-Funktionen, wie das Senden von Emojis durch spezifische Handgesten, um die Kommunikation lebendiger und ausdrucksstärker zu gestalten.
 - 🔲 **Spiele**: Integration von "TicTacToe" und "Schere, Stein, Papier", steuerbar durch Handgesten für spielerische Nutzerinteraktion.
 - 🔲 **Tonkontrolle**: Implementierung mehrerer Funktionen zur Lautstärkeregelung mittels Handgesten, die es Benutzern erlaubt, den Ton lauter, leiser oder aus zu stellen.
+- 🔲 **Videocall**: Entwicklung einer Videocall-Funktion, die es Nutzern ermöglicht, durch Handgesten Videoanrufe zu starten, zu steuern und zu beenden.
+
 
