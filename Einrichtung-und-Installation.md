@@ -25,6 +25,3 @@ pip install -r requirements.txt
 python main.py
 
 
-## Fertig!
-
-Nach diesen Schritten sollte das Gestensteuerungsprojekt laufen.
